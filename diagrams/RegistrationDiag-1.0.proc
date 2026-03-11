@@ -312,7 +312,7 @@
               <children xmi:type="notation:DecorationNode" xmi:id="_iLNCoh1OEfG8gflEumU_rg" type="5025">
                 <layoutConstraint xmi:type="notation:Location" xmi:id="_iLNCox1OEfG8gflEumU_rg" y="5"/>
               </children>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iLNCoR1OEfG8gflEumU_rg" x="435" y="262"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iLNCoR1OEfG8gflEumU_rg" x="498" y="262"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_exoUcx1NEfG8gflEumU_rg"/>
