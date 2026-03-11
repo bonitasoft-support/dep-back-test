@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:actormapping="http://www.bonitasoft.org/ns/actormapping/6.0" xmlns:configuration="http://www.bonitasoft.org/ns/studio/configuration" xmlns:decision="http://www.bonitasoft.org/ns/studio/process/decision" xmlns:expression="http://www.bonitasoft.org/ns/studio/expression" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:process="http://www.bonitasoft.org/ns/studio/process" xsi:schemaLocation="http://www.bonitasoft.org/ns/studio/process/decision http://www.bonitasoft.org/ns/studio/process#//decision">
+  <process:MainProcess xmi:id="_eIU7sB1REfGBeMLQomL5WQ" name="7-15-9-Diag" bonitaModelVersion="7.12.0-004">
+    <elements xmi:type="process:Pool" xmi:id="_eIViwB1REfGBeMLQomL5WQ" name="p7-15-9">
+      <elements xmi:type="process:Lane" xmi:id="_eIViwR1REfGBeMLQomL5WQ" name="Employee lane" actor="_eIVi2h1REfGBeMLQomL5WQ">
+        <elements xmi:type="process:StartEvent" xmi:id="_eIViwh1REfGBeMLQomL5WQ" name="Start1" outgoing="_eIVi1x1REfGBeMLQomL5WQ _QZddUB1kEfGlrf4rtsYnyg">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_eIViwx1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_eIVixB1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_eIVixR1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:Task" xmi:id="_eIVixh1REfGBeMLQomL5WQ" name="Step1" outgoing="_eyujkB1REfGBeMLQomL5WQ" incoming="_eIVi1x1REfGBeMLQomL5WQ" overrideActorsOfTheLane="false">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_eIVixx1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_eIViyB1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_eIViyR1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+          <loopCondition xmi:type="expression:Expression" xmi:id="_eIViyh1REfGBeMLQomL5WQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <loopMaximum xmi:type="expression:Expression" xmi:id="_eIViyx1REfGBeMLQomL5WQ" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_eIVizB1REfGBeMLQomL5WQ" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <iteratorExpression xmi:type="expression:Expression" xmi:id="_eIVizR1REfGBeMLQomL5WQ" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
+          <completionCondition xmi:type="expression:Expression" xmi:id="_eIVizh1REfGBeMLQomL5WQ" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <formMapping xmi:type="process:FormMapping" xmi:id="_eIVizx1REfGBeMLQomL5WQ">
+            <targetForm xmi:type="expression:Expression" xmi:id="_eIVi0B1REfGBeMLQomL5WQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+          </formMapping>
+          <contract xmi:type="process:Contract" xmi:id="_eIVi0R1REfGBeMLQomL5WQ"/>
+          <expectedDuration xmi:type="expression:Expression" xmi:id="_eIVi0h1REfGBeMLQomL5WQ" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:EndTerminatedEvent" xmi:id="_eyRQkB1REfGBeMLQomL5WQ" name="End1" incoming="_eyujkB1REfGBeMLQomL5WQ _QpYvsB1kEfGlrf4rtsYnyg">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_eyTs0R1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_eyTs0B1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_eyTs0h1REfGBeMLQomL5WQ" name="" content="" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:ServiceTask" xmi:id="_QZB_gB1kEfGlrf4rtsYnyg" name="Step2" outgoing="_QpYvsB1kEfGlrf4rtsYnyg" incoming="_QZddUB1kEfGlrf4rtsYnyg">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_QZIGIR1kEfGlrf4rtsYnyg" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_QZIGIB1kEfGlrf4rtsYnyg" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_QZIGIh1kEfGlrf4rtsYnyg" name="" content="" returnTypeFixed="true"/>
+          <loopCondition xmi:type="expression:Expression" xmi:id="_QZIGIx1kEfGlrf4rtsYnyg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <loopMaximum xmi:type="expression:Expression" xmi:id="_QZIGJB1kEfGlrf4rtsYnyg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_QZIGJR1kEfGlrf4rtsYnyg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <iteratorExpression xmi:type="expression:Expression" xmi:id="_QZIGJx1kEfGlrf4rtsYnyg" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
+          <completionCondition xmi:type="expression:Expression" xmi:id="_QZIGJh1kEfGlrf4rtsYnyg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+        </elements>
+      </elements>
+      <formMapping xmi:type="process:FormMapping" xmi:id="_eIVi0x1REfGBeMLQomL5WQ">
+        <targetForm xmi:type="expression:Expression" xmi:id="_eIVi1B1REfGBeMLQomL5WQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+      </formMapping>
+      <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_eIVi1R1REfGBeMLQomL5WQ">
+        <targetForm xmi:type="expression:Expression" xmi:id="_eIVi1h1REfGBeMLQomL5WQ" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+      </overviewFormMapping>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_eIVi1x1REfGBeMLQomL5WQ" target="_eIVixh1REfGBeMLQomL5WQ" source="_eIViwh1REfGBeMLQomL5WQ">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_eIVi2B1REfGBeMLQomL5WQ"/>
+        <condition xmi:type="expression:Expression" xmi:id="_eIVi2R1REfGBeMLQomL5WQ" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_eyujkB1REfGBeMLQomL5WQ" target="_eyRQkB1REfGBeMLQomL5WQ" source="_eIVixh1REfGBeMLQomL5WQ">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_eyvKoB1REfGBeMLQomL5WQ"/>
+        <condition xmi:type="expression:Expression" xmi:id="_eyvKoR1REfGBeMLQomL5WQ" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_QZddUB1kEfGlrf4rtsYnyg" target="_QZB_gB1kEfGlrf4rtsYnyg" source="_eIViwh1REfGBeMLQomL5WQ">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_QZddUR1kEfGlrf4rtsYnyg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_QZddUh1kEfGlrf4rtsYnyg" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_QpYvsB1kEfGlrf4rtsYnyg" target="_eyRQkB1REfGBeMLQomL5WQ" source="_QZB_gB1kEfGlrf4rtsYnyg">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_QpYvsR1kEfGlrf4rtsYnyg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_QpYvsh1kEfGlrf4rtsYnyg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <actors xmi:type="process:Actor" xmi:id="_eIVi2h1REfGBeMLQomL5WQ" documentation="This is an example of actor that is mapped to any ACME users" name="Employee actor" initiator="true"/>
+      <configurations xmi:type="configuration:Configuration" xmi:id="_jXJxAB1REfGBeMLQomL5WQ" name="ImadeEnv" version="7.12.0-004" username="walter.bates">
+        <actorMappings xmi:type="actormapping:ActorMappingsType" xmi:id="_jXJxDB1REfGBeMLQomL5WQ">
+          <actorMapping xmi:type="actormapping:ActorMapping" xmi:id="_jXJxDR1REfGBeMLQomL5WQ" name="Employee actor">
+            <groups xmi:type="actormapping:Groups" xmi:id="_jXJxDh1REfGBeMLQomL5WQ"/>
+            <memberships xmi:type="actormapping:Membership" xmi:id="_jXJxDx1REfGBeMLQomL5WQ"/>
+            <roles xmi:type="actormapping:Roles" xmi:id="_jXJxEB1REfGBeMLQomL5WQ">
+              <role>member</role>
+            </roles>
+            <users xmi:type="actormapping:Users" xmi:id="_jXJxER1REfGBeMLQomL5WQ"/>
+          </actorMapping>
+        </actorMappings>
+        <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_jXJxAR1REfGBeMLQomL5WQ" id="CONNECTOR"/>
+        <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_jXJxAh1REfGBeMLQomL5WQ" id="GROOVY_SCRIPT">
+          <fragments xmi:type="configuration:Fragment" xmi:id="_jXJxBh1REfGBeMLQomL5WQ" key="com/no/support/ImadeUtil001.groovy" value="com/no/support/ImadeUtil001.groovy" exported="false" type="GROOVY_SCRIPT"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_jXJxBx1REfGBeMLQomL5WQ" key="com/no/support/ImadeUtil002.groovy" value="com/no/support/ImadeUtil002.groovy" exported="false" type="GROOVY_SCRIPT"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_jXJxCB1REfGBeMLQomL5WQ" key="com/no/support/ImadeUtil003.groovy" value="com/no/support/ImadeUtil003.groovy" type="GROOVY_SCRIPT"/>
+        </processDependencies>
+        <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_jXJxAx1REfGBeMLQomL5WQ" id="ACTOR_FILTER"/>
+        <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_jXJxBB1REfGBeMLQomL5WQ" id="OTHER">
+          <fragments xmi:type="configuration:Fragment" xmi:id="_mau2wB1REfGBeMLQomL5WQ" key="lib0001-1.0-SNAPSHOT.jar" value="lib0001-1.0-SNAPSHOT.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_mau2wR1REfGBeMLQomL5WQ" key="lib0002-1.0-SNAPSHOT.jar" value="lib0002-1.0-SNAPSHOT.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtY5gB1kEfGlrf4rtsYnyg" key="reactor-netty-http-1.1.31.jar" value="reactor-netty-http-1.1.31.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgkB1kEfGlrf4rtsYnyg" key="netty-codec-http-4.1.122.Final.jar" value="netty-codec-http-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgkR1kEfGlrf4rtsYnyg" key="netty-common-4.1.122.Final.jar" value="netty-common-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgkh1kEfGlrf4rtsYnyg" key="netty-buffer-4.1.122.Final.jar" value="netty-buffer-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgkx1kEfGlrf4rtsYnyg" key="netty-transport-4.1.122.Final.jar" value="netty-transport-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZglB1kEfGlrf4rtsYnyg" key="netty-resolver-4.1.122.Final.jar" value="netty-resolver-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZglR1kEfGlrf4rtsYnyg" key="netty-codec-4.1.122.Final.jar" value="netty-codec-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZglh1kEfGlrf4rtsYnyg" key="netty-handler-4.1.122.Final.jar" value="netty-handler-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZglx1kEfGlrf4rtsYnyg" key="netty-transport-native-unix-common-4.1.122.Final.jar" value="netty-transport-native-unix-common-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgmB1kEfGlrf4rtsYnyg" key="netty-codec-http2-4.1.122.Final.jar" value="netty-codec-http2-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgmR1kEfGlrf4rtsYnyg" key="netty-resolver-dns-4.1.122.Final.jar" value="netty-resolver-dns-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgmh1kEfGlrf4rtsYnyg" key="netty-codec-dns-4.1.122.Final.jar" value="netty-codec-dns-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgmx1kEfGlrf4rtsYnyg" key="netty-resolver-dns-native-macos-4.1.122.Final-osx-x86_64.jar" value="netty-resolver-dns-native-macos-4.1.122.Final-osx-x86_64.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgnB1kEfGlrf4rtsYnyg" key="netty-resolver-dns-classes-macos-4.1.122.Final.jar" value="netty-resolver-dns-classes-macos-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgnR1kEfGlrf4rtsYnyg" key="netty-transport-native-epoll-4.1.122.Final-linux-x86_64.jar" value="netty-transport-native-epoll-4.1.122.Final-linux-x86_64.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgnh1kEfGlrf4rtsYnyg" key="netty-transport-classes-epoll-4.1.122.Final.jar" value="netty-transport-classes-epoll-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgnx1kEfGlrf4rtsYnyg" key="reactor-netty-core-1.1.31.jar" value="reactor-netty-core-1.1.31.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgoB1kEfGlrf4rtsYnyg" key="netty-handler-proxy-4.1.122.Final.jar" value="netty-handler-proxy-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgoR1kEfGlrf4rtsYnyg" key="netty-codec-socks-4.1.122.Final.jar" value="netty-codec-socks-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtZgoh1kEfGlrf4rtsYnyg" key="reactor-core-3.5.20.jar" value="reactor-core-3.5.20.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHoB1kEfGlrf4rtsYnyg" key="reactive-streams-1.0.4.jar" value="reactive-streams-1.0.4.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHoR1kEfGlrf4rtsYnyg" key="r2dbc-postgresql-0.8.13.RELEASE.jar" value="r2dbc-postgresql-0.8.13.RELEASE.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHoh1kEfGlrf4rtsYnyg" key="r2dbc-spi-0.8.6.RELEASE.jar" value="r2dbc-spi-0.8.6.RELEASE.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHox1kEfGlrf4rtsYnyg" key="client-2.1.jar" value="client-2.1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHpB1kEfGlrf4rtsYnyg" key="common-2.1.jar" value="common-2.1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHpR1kEfGlrf4rtsYnyg" key="saslprep-1.1.jar" value="saslprep-1.1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHph1kEfGlrf4rtsYnyg" key="stringprep-1.1.jar" value="stringprep-1.1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHpx1kEfGlrf4rtsYnyg" key="reactor-netty-0.9.25.RELEASE.jar" value="reactor-netty-0.9.25.RELEASE.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHqB1kEfGlrf4rtsYnyg" key="kafka-clients-3.6.0.jar" value="kafka-clients-3.6.0.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHqR1kEfGlrf4rtsYnyg" key="zstd-jni-1.5.5-1.jar" value="zstd-jni-1.5.5-1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHqh1kEfGlrf4rtsYnyg" key="lz4-java-1.8.0.jar" value="lz4-java-1.8.0.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHqx1kEfGlrf4rtsYnyg" key="snappy-java-1.1.10.4.jar" value="snappy-java-1.1.10.4.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHrB1kEfGlrf4rtsYnyg" key="slf4j-api-1.7.30.jar" value="slf4j-api-1.7.30.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHrR1kEfGlrf4rtsYnyg" key="aws-java-sdk-s3-1.12.600.jar" value="aws-java-sdk-s3-1.12.600.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHrh1kEfGlrf4rtsYnyg" key="aws-java-sdk-kms-1.12.600.jar" value="aws-java-sdk-kms-1.12.600.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHrx1kEfGlrf4rtsYnyg" key="aws-java-sdk-core-1.12.600.jar" value="aws-java-sdk-core-1.12.600.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHsB1kEfGlrf4rtsYnyg" key="jmespath-java-1.12.600.jar" value="jmespath-java-1.12.600.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHsR1kEfGlrf4rtsYnyg" key="commons-logging-1.1.3.jar" value="commons-logging-1.1.3.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHsh1kEfGlrf4rtsYnyg" key="commons-codec-1.15.jar" value="commons-codec-1.15.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHsx1kEfGlrf4rtsYnyg" key="httpclient-4.5.13.jar" value="httpclient-4.5.13.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHtB1kEfGlrf4rtsYnyg" key="httpcore-4.4.13.jar" value="httpcore-4.4.13.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHtR1kEfGlrf4rtsYnyg" key="ion-java-1.0.2.jar" value="ion-java-1.0.2.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHth1kEfGlrf4rtsYnyg" key="jackson-databind-2.13.4.2.jar" value="jackson-databind-2.13.4.2.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHtx1kEfGlrf4rtsYnyg" key="jackson-dataformat-cbor-2.13.4.jar" value="jackson-dataformat-cbor-2.13.4.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHuB1kEfGlrf4rtsYnyg" key="jackson-core-2.13.4.jar" value="jackson-core-2.13.4.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_WtaHuR1kEfGlrf4rtsYnyg" key="joda-time-2.8.1.jar" value="joda-time-2.8.1.jar" type="JAR"/>
+        </processDependencies>
+        <applicationDependencies xmi:type="configuration:FragmentContainer" xmi:id="_jXJxBR1REfGBeMLQomL5WQ" id="GROOVY_SCRIPT">
+          <fragments xmi:type="configuration:Fragment" xmi:id="_jXJxCR1REfGBeMLQomL5WQ" key="com/no/support/ImadeUtil001.groovy" value="com/no/support/ImadeUtil001.groovy" exported="false" type="GROOVY_SCRIPT"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_jXJxCh1REfGBeMLQomL5WQ" key="com/no/support/ImadeUtil002.groovy" value="com/no/support/ImadeUtil002.groovy" exported="false" type="GROOVY_SCRIPT"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_jXJxCx1REfGBeMLQomL5WQ" key="com/no/support/ImadeUtil003.groovy" value="com/no/support/ImadeUtil003.groovy" exported="false" type="GROOVY_SCRIPT"/>
+        </applicationDependencies>
+      </configurations>
+      <contract xmi:type="process:Contract" xmi:id="_eIVi2x1REfGBeMLQomL5WQ"/>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_eIVi3B1REfGBeMLQomL5WQ">
+        <name xmi:type="expression:Expression" xmi:id="_eIVi3R1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_eIVi3h1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_eIVi3x1REfGBeMLQomL5WQ">
+        <name xmi:type="expression:Expression" xmi:id="_eIVi4B1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_eIVi4R1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_eIVi4h1REfGBeMLQomL5WQ">
+        <name xmi:type="expression:Expression" xmi:id="_eIVi4x1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_eIVi5B1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_eIVi5R1REfGBeMLQomL5WQ">
+        <name xmi:type="expression:Expression" xmi:id="_eIVi5h1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_eIVi5x1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_eIVi6B1REfGBeMLQomL5WQ">
+        <name xmi:type="expression:Expression" xmi:id="_eIVi6R1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_eIVi6h1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+    </elements>
+    <datatypes xmi:type="process:BooleanType" xmi:id="_eIVi6x1REfGBeMLQomL5WQ" name="Boolean"/>
+    <datatypes xmi:type="process:DateType" xmi:id="_eIVi7B1REfGBeMLQomL5WQ" name="Date"/>
+    <datatypes xmi:type="process:IntegerType" xmi:id="_eIVi7R1REfGBeMLQomL5WQ" name="Integer"/>
+    <datatypes xmi:type="process:LongType" xmi:id="_eIVi7h1REfGBeMLQomL5WQ" name="Long"/>
+    <datatypes xmi:type="process:DoubleType" xmi:id="_eIVi7x1REfGBeMLQomL5WQ" name="Double"/>
+    <datatypes xmi:type="process:StringType" xmi:id="_eIVi8B1REfGBeMLQomL5WQ" name="Text"/>
+    <datatypes xmi:type="process:JavaType" xmi:id="_eIVi8R1REfGBeMLQomL5WQ" name="Java_object"/>
+    <datatypes xmi:type="process:XMLType" xmi:id="_eIVi8h1REfGBeMLQomL5WQ" name="XML"/>
+    <datatypes xmi:type="process:BusinessObjectType" xmi:id="_eIVi8x1REfGBeMLQomL5WQ" name="Business_Object"/>
+  </process:MainProcess>
+  <notation:Diagram xmi:id="_eIVi9B1REfGBeMLQomL5WQ" type="Process" element="_eIU7sB1REfGBeMLQomL5WQ" name="MyDiagram" measurementUnit="Pixel">
+    <children xmi:type="notation:Node" xmi:id="_eIVi9R1REfGBeMLQomL5WQ" type="2007" element="_eIViwB1REfGBeMLQomL5WQ">
+      <children xmi:type="notation:DecorationNode" xmi:id="_eIVi9h1REfGBeMLQomL5WQ" type="5008"/>
+      <children xmi:type="notation:DecorationNode" xmi:id="_eIVi9x1REfGBeMLQomL5WQ" type="7001">
+        <children xmi:type="notation:Node" xmi:id="_eIVi-B1REfGBeMLQomL5WQ" type="3007" element="_eIViwR1REfGBeMLQomL5WQ">
+          <children xmi:type="notation:DecorationNode" xmi:id="_eIVi-R1REfGBeMLQomL5WQ" type="5007"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_eIVi-h1REfGBeMLQomL5WQ" type="7002">
+            <children xmi:type="notation:Shape" xmi:id="_eIVi-x1REfGBeMLQomL5WQ" type="3005" element="_eIVixh1REfGBeMLQomL5WQ" fontName="Ubuntu" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_eIVi_B1REfGBeMLQomL5WQ" type="5005"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eIVi_R1REfGBeMLQomL5WQ" x="213" y="58"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_eIVi_h1REfGBeMLQomL5WQ" type="3002" element="_eIViwh1REfGBeMLQomL5WQ" fontName="Ubuntu">
+              <children xmi:type="notation:DecorationNode" xmi:id="_eIVi_x1REfGBeMLQomL5WQ" type="5024">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_eIVjAB1REfGBeMLQomL5WQ" y="5"/>
+              </children>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eIVjAR1REfGBeMLQomL5WQ" x="60" y="68"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_eyn14B1REfGBeMLQomL5WQ" type="3062" element="_eyRQkB1REfGBeMLQomL5WQ" fontName="Ubuntu">
+              <children xmi:type="notation:DecorationNode" xmi:id="_eyoc8B1REfGBeMLQomL5WQ" type="5090">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_eyoc8R1REfGBeMLQomL5WQ" y="5"/>
+              </children>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eyn14R1REfGBeMLQomL5WQ" x="467" y="75"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_QZVhgB1kEfGlrf4rtsYnyg" type="3027" element="_QZB_gB1kEfGlrf4rtsYnyg" fontName="Ubuntu" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_QZVhgh1kEfGlrf4rtsYnyg" type="5017"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QZVhgR1kEfGlrf4rtsYnyg" x="229" y="152"/>
+            </children>
+          </children>
+          <styles xmi:type="notation:DescriptionStyle" xmi:id="_eIVjAh1REfGBeMLQomL5WQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_eIVjAx1REfGBeMLQomL5WQ" fontName="Ubuntu"/>
+          <styles xmi:type="notation:LineStyle" xmi:id="_eIVjBB1REfGBeMLQomL5WQ"/>
+          <styles xmi:type="notation:FillStyle" xmi:id="_eIVjBR1REfGBeMLQomL5WQ"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eIVjBh1REfGBeMLQomL5WQ"/>
+        </children>
+      </children>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_eIVjBx1REfGBeMLQomL5WQ"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_eIVjCB1REfGBeMLQomL5WQ" fontName="Ubuntu"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_eIVjCR1REfGBeMLQomL5WQ"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_eIVjCh1REfGBeMLQomL5WQ"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eIVjCx1REfGBeMLQomL5WQ" width="1254" height="250"/>
+    </children>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_eIVjDB1REfGBeMLQomL5WQ"/>
+    <edges xmi:type="notation:Connector" xmi:id="_eIVjDR1REfGBeMLQomL5WQ" type="4001" element="_eIVi1x1REfGBeMLQomL5WQ" source="_eIVi_h1REfGBeMLQomL5WQ" target="_eIVi-x1REfGBeMLQomL5WQ" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_eIVjDh1REfGBeMLQomL5WQ" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_eIVjDx1REfGBeMLQomL5WQ" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_eIVjEB1REfGBeMLQomL5WQ" fontName="Ubuntu"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eIVjER1REfGBeMLQomL5WQ" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_eyvxsB1REfGBeMLQomL5WQ" type="4001" element="_eyujkB1REfGBeMLQomL5WQ" source="_eIVi-x1REfGBeMLQomL5WQ" target="_eyn14B1REfGBeMLQomL5WQ" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_eyvxsx1REfGBeMLQomL5WQ" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_eyvxtB1REfGBeMLQomL5WQ" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_eyvxsR1REfGBeMLQomL5WQ" fontName="Ubuntu"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_eyvxsh1REfGBeMLQomL5WQ" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_QZercB1kEfGlrf4rtsYnyg" type="4001" element="_QZddUB1kEfGlrf4rtsYnyg" source="_eIVi_h1REfGBeMLQomL5WQ" target="_QZVhgB1kEfGlrf4rtsYnyg" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_QZfSgB1kEfGlrf4rtsYnyg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_QZfSgR1kEfGlrf4rtsYnyg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_QZercR1kEfGlrf4rtsYnyg" fontName="Ubuntu"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_QZerch1kEfGlrf4rtsYnyg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_QpZWwB1kEfGlrf4rtsYnyg" type="4001" element="_QpYvsB1kEfGlrf4rtsYnyg" source="_QZVhgB1kEfGlrf4rtsYnyg" target="_eyn14B1REfGBeMLQomL5WQ" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_QpZWwx1kEfGlrf4rtsYnyg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_QpZWxB1kEfGlrf4rtsYnyg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_QpZWwR1kEfGlrf4rtsYnyg" fontName="Ubuntu"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_QpZWwh1kEfGlrf4rtsYnyg" points="[0, 0, -160, 82]$[161, -80, 1, 2]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Qpak4B1kEfGlrf4rtsYnyg" id="(1.0,0.58)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_QpbL8B1kEfGlrf4rtsYnyg" id="(0.7333333333333333,0.8)"/>
+    </edges>
+  </notation:Diagram>
+</xmi:XMI>
