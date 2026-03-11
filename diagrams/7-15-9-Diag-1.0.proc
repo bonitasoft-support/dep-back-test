@@ -136,6 +136,76 @@
           <fragments xmi:type="configuration:Fragment" xmi:id="_jXJxCx1REfGBeMLQomL5WQ" key="com/no/support/ImadeUtil003.groovy" value="com/no/support/ImadeUtil003.groovy" exported="false" type="GROOVY_SCRIPT"/>
         </applicationDependencies>
       </configurations>
+      <configurations xmi:type="configuration:Configuration" xmi:id="_fSq30B1lEfGR8aysVMA1iw" name="Production" version="7.12.0-004" username="walter.bates">
+        <actorMappings xmi:type="actormapping:ActorMappingsType" xmi:id="_fStUEx1lEfGR8aysVMA1iw">
+          <actorMapping xmi:type="actormapping:ActorMapping" xmi:id="_fStUFB1lEfGR8aysVMA1iw" name="Employee actor">
+            <groups xmi:type="actormapping:Groups" xmi:id="_fStUFR1lEfGR8aysVMA1iw"/>
+            <memberships xmi:type="actormapping:Membership" xmi:id="_fStUFh1lEfGR8aysVMA1iw"/>
+            <roles xmi:type="actormapping:Roles" xmi:id="_fStUFx1lEfGR8aysVMA1iw"/>
+            <users xmi:type="actormapping:Users" xmi:id="_fStUGB1lEfGR8aysVMA1iw"/>
+          </actorMapping>
+        </actorMappings>
+        <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_fSq30R1lEfGR8aysVMA1iw" id="CONNECTOR"/>
+        <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_fSq30h1lEfGR8aysVMA1iw" id="GROOVY_SCRIPT">
+          <fragments xmi:type="configuration:Fragment" xmi:id="_fSstAB1lEfGR8aysVMA1iw" key="com/no/support/ImadeUtil001.groovy" value="com/no/support/ImadeUtil001.groovy" exported="false" type="GROOVY_SCRIPT"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_fSstAR1lEfGR8aysVMA1iw" key="com/no/support/ImadeUtil002.groovy" value="com/no/support/ImadeUtil002.groovy" exported="false" type="GROOVY_SCRIPT"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_fSstAh1lEfGR8aysVMA1iw" key="com/no/support/ImadeUtil003.groovy" value="com/no/support/ImadeUtil003.groovy" exported="false" type="GROOVY_SCRIPT"/>
+        </processDependencies>
+        <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_fSq30x1lEfGR8aysVMA1iw" id="ACTOR_FILTER"/>
+        <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_fSq31B1lEfGR8aysVMA1iw" id="OTHER">
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6RHwB1lEfGR8aysVMA1iw" key="reactor-netty-http-1.1.31.jar" value="reactor-netty-http-1.1.31.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6RHwR1lEfGR8aysVMA1iw" key="netty-codec-http-4.1.122.Final.jar" value="netty-codec-http-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru0B1lEfGR8aysVMA1iw" key="netty-common-4.1.122.Final.jar" value="netty-common-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru0R1lEfGR8aysVMA1iw" key="netty-buffer-4.1.122.Final.jar" value="netty-buffer-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru0h1lEfGR8aysVMA1iw" key="netty-transport-4.1.122.Final.jar" value="netty-transport-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru0x1lEfGR8aysVMA1iw" key="netty-resolver-4.1.122.Final.jar" value="netty-resolver-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru1B1lEfGR8aysVMA1iw" key="netty-codec-4.1.122.Final.jar" value="netty-codec-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru1R1lEfGR8aysVMA1iw" key="netty-handler-4.1.122.Final.jar" value="netty-handler-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru1h1lEfGR8aysVMA1iw" key="netty-transport-native-unix-common-4.1.122.Final.jar" value="netty-transport-native-unix-common-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru1x1lEfGR8aysVMA1iw" key="netty-codec-http2-4.1.122.Final.jar" value="netty-codec-http2-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru2B1lEfGR8aysVMA1iw" key="netty-resolver-dns-4.1.122.Final.jar" value="netty-resolver-dns-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru2R1lEfGR8aysVMA1iw" key="netty-codec-dns-4.1.122.Final.jar" value="netty-codec-dns-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru2h1lEfGR8aysVMA1iw" key="netty-resolver-dns-native-macos-4.1.122.Final-osx-x86_64.jar" value="netty-resolver-dns-native-macos-4.1.122.Final-osx-x86_64.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru2x1lEfGR8aysVMA1iw" key="netty-resolver-dns-classes-macos-4.1.122.Final.jar" value="netty-resolver-dns-classes-macos-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru3B1lEfGR8aysVMA1iw" key="netty-transport-native-epoll-4.1.122.Final-linux-x86_64.jar" value="netty-transport-native-epoll-4.1.122.Final-linux-x86_64.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru3R1lEfGR8aysVMA1iw" key="netty-transport-classes-epoll-4.1.122.Final.jar" value="netty-transport-classes-epoll-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru3h1lEfGR8aysVMA1iw" key="reactor-netty-core-1.1.31.jar" value="reactor-netty-core-1.1.31.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru3x1lEfGR8aysVMA1iw" key="netty-handler-proxy-4.1.122.Final.jar" value="netty-handler-proxy-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru4B1lEfGR8aysVMA1iw" key="netty-codec-socks-4.1.122.Final.jar" value="netty-codec-socks-4.1.122.Final.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru4R1lEfGR8aysVMA1iw" key="reactor-core-3.5.20.jar" value="reactor-core-3.5.20.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru4h1lEfGR8aysVMA1iw" key="reactive-streams-1.0.4.jar" value="reactive-streams-1.0.4.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru4x1lEfGR8aysVMA1iw" key="r2dbc-postgresql-0.8.13.RELEASE.jar" value="r2dbc-postgresql-0.8.13.RELEASE.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru5B1lEfGR8aysVMA1iw" key="r2dbc-spi-0.8.6.RELEASE.jar" value="r2dbc-spi-0.8.6.RELEASE.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru5R1lEfGR8aysVMA1iw" key="client-2.1.jar" value="client-2.1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru5h1lEfGR8aysVMA1iw" key="common-2.1.jar" value="common-2.1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru5x1lEfGR8aysVMA1iw" key="saslprep-1.1.jar" value="saslprep-1.1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru6B1lEfGR8aysVMA1iw" key="stringprep-1.1.jar" value="stringprep-1.1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru6R1lEfGR8aysVMA1iw" key="reactor-netty-0.9.25.RELEASE.jar" value="reactor-netty-0.9.25.RELEASE.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru6h1lEfGR8aysVMA1iw" key="kafka-clients-3.6.0.jar" value="kafka-clients-3.6.0.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru6x1lEfGR8aysVMA1iw" key="zstd-jni-1.5.5-1.jar" value="zstd-jni-1.5.5-1.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6Ru7B1lEfGR8aysVMA1iw" key="lz4-java-1.8.0.jar" value="lz4-java-1.8.0.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV4B1lEfGR8aysVMA1iw" key="snappy-java-1.1.10.4.jar" value="snappy-java-1.1.10.4.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV4R1lEfGR8aysVMA1iw" key="slf4j-api-1.7.30.jar" value="slf4j-api-1.7.30.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV4h1lEfGR8aysVMA1iw" key="aws-java-sdk-s3-1.12.600.jar" value="aws-java-sdk-s3-1.12.600.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV4x1lEfGR8aysVMA1iw" key="aws-java-sdk-kms-1.12.600.jar" value="aws-java-sdk-kms-1.12.600.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV5B1lEfGR8aysVMA1iw" key="aws-java-sdk-core-1.12.600.jar" value="aws-java-sdk-core-1.12.600.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV5R1lEfGR8aysVMA1iw" key="jmespath-java-1.12.600.jar" value="jmespath-java-1.12.600.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV5h1lEfGR8aysVMA1iw" key="commons-logging-1.1.3.jar" value="commons-logging-1.1.3.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV5x1lEfGR8aysVMA1iw" key="commons-codec-1.15.jar" value="commons-codec-1.15.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV6B1lEfGR8aysVMA1iw" key="httpclient-4.5.13.jar" value="httpclient-4.5.13.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV6R1lEfGR8aysVMA1iw" key="httpcore-4.4.13.jar" value="httpcore-4.4.13.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV6h1lEfGR8aysVMA1iw" key="ion-java-1.0.2.jar" value="ion-java-1.0.2.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV6x1lEfGR8aysVMA1iw" key="jackson-databind-2.13.4.2.jar" value="jackson-databind-2.13.4.2.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV7B1lEfGR8aysVMA1iw" key="jackson-dataformat-cbor-2.13.4.jar" value="jackson-dataformat-cbor-2.13.4.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV7R1lEfGR8aysVMA1iw" key="jackson-core-2.13.4.jar" value="jackson-core-2.13.4.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_g6SV7h1lEfGR8aysVMA1iw" key="joda-time-2.8.1.jar" value="joda-time-2.8.1.jar" type="JAR"/>
+        </processDependencies>
+        <applicationDependencies xmi:type="configuration:FragmentContainer" xmi:id="_fSq31R1lEfGR8aysVMA1iw" id="GROOVY_SCRIPT">
+          <fragments xmi:type="configuration:Fragment" xmi:id="_fStUEB1lEfGR8aysVMA1iw" key="com/no/support/ImadeUtil001.groovy" value="com/no/support/ImadeUtil001.groovy" exported="false" type="GROOVY_SCRIPT"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_fStUER1lEfGR8aysVMA1iw" key="com/no/support/ImadeUtil002.groovy" value="com/no/support/ImadeUtil002.groovy" exported="false" type="GROOVY_SCRIPT"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_fStUEh1lEfGR8aysVMA1iw" key="com/no/support/ImadeUtil003.groovy" value="com/no/support/ImadeUtil003.groovy" exported="false" type="GROOVY_SCRIPT"/>
+        </applicationDependencies>
+      </configurations>
       <contract xmi:type="process:Contract" xmi:id="_eIVi2x1REfGBeMLQomL5WQ"/>
       <searchIndexes xmi:type="process:SearchIndex" xmi:id="_eIVi3B1REfGBeMLQomL5WQ">
         <name xmi:type="expression:Expression" xmi:id="_eIVi3R1REfGBeMLQomL5WQ" content="" returnTypeFixed="true"/>
