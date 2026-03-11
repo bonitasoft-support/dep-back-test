@@ -194,6 +194,8 @@
         <processDependencies xmi:type="configuration:FragmentContainer" xmi:id="_Ek5Pqx1PEfG8gflEumU_rg" id="OTHER">
           <fragments xmi:type="configuration:Fragment" xmi:id="_H7szYB1PEfG8gflEumU_rg" key="lib0718-1.0-SNAPSHOT.jar" value="lib0718-1.0-SNAPSHOT.jar" type="JAR"/>
           <fragments xmi:type="configuration:Fragment" xmi:id="_H7szYR1PEfG8gflEumU_rg" key="lib0719-1.0-SNAPSHOT.jar" value="lib0719-1.0-SNAPSHOT.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_ztrTgB1REfGBeMLQomL5WQ" key="lib0006-1.0-SNAPSHOT.jar" value="lib0006-1.0-SNAPSHOT.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_ztr6kB1REfGBeMLQomL5WQ" key="lib0007-1.0-SNAPSHOT.jar" value="lib0007-1.0-SNAPSHOT.jar" type="JAR"/>
         </processDependencies>
         <applicationDependencies xmi:type="configuration:FragmentContainer" xmi:id="_Ek5PrB1PEfG8gflEumU_rg" id="GROOVY_SCRIPT">
           <fragments xmi:type="configuration:Fragment" xmi:id="_Ek52uR1PEfG8gflEumU_rg" key="com/no/support/ImadeUtil001.groovy" value="com/no/support/ImadeUtil001.groovy" exported="false" type="GROOVY_SCRIPT"/>
@@ -236,6 +238,8 @@
           <fragments xmi:type="configuration:Fragment" xmi:id="_TLHSIR1PEfG8gflEumU_rg" key="lib0719-1.0-SNAPSHOT.jar" value="lib0719-1.0-SNAPSHOT.jar" type="JAR"/>
           <fragments xmi:type="configuration:Fragment" xmi:id="_TLHSIh1PEfG8gflEumU_rg" key="lib0720-1.0-SNAPSHOT.jar" value="lib0720-1.0-SNAPSHOT.jar" type="JAR"/>
           <fragments xmi:type="configuration:Fragment" xmi:id="_TLHSIx1PEfG8gflEumU_rg" key="lib0717-1.0-SNAPSHOT.jar" value="lib0717-1.0-SNAPSHOT.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_xAn3YB1REfGBeMLQomL5WQ" key="lib0003-1.0-SNAPSHOT.jar" value="lib0003-1.0-SNAPSHOT.jar" type="JAR"/>
+          <fragments xmi:type="configuration:Fragment" xmi:id="_xAoecB1REfGBeMLQomL5WQ" key="lib0004-1.0-SNAPSHOT.jar" value="lib0004-1.0-SNAPSHOT.jar" type="JAR"/>
         </processDependencies>
         <applicationDependencies xmi:type="configuration:FragmentContainer" xmi:id="_PEpzHB1PEfG8gflEumU_rg" id="GROOVY_SCRIPT">
           <fragments xmi:type="configuration:Fragment" xmi:id="_PEqaIx1PEfG8gflEumU_rg" key="com/no/support/ImadeUtil001.groovy" value="com/no/support/ImadeUtil001.groovy" exported="false" type="GROOVY_SCRIPT"/>
