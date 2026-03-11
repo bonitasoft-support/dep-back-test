@@ -317,7 +317,7 @@
               <children xmi:type="notation:DecorationNode" xmi:id="_iLNCoh1OEfG8gflEumU_rg" type="5025" element="_iLL0gB1OEfG8gflEumU_rg">
                 <layoutConstraint xmi:type="notation:Location" xmi:id="_iLNCox1OEfG8gflEumU_rg" y="5"/>
               </children>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iLNCoR1OEfG8gflEumU_rg" x="435" y="262"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iLNCoR1OEfG8gflEumU_rg" x="517" y="268"/>
             </children>
           </children>
           <styles xmi:type="notation:DescriptionStyle" xmi:id="_exoUcx1NEfG8gflEumU_rg"/>
@@ -360,7 +360,7 @@
         <layoutConstraint xmi:type="notation:Location" xmi:id="_sGjG4R1NEfG8gflEumU_rg" y="-10"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_sGif0x1NEfG8gflEumU_rg" fontName="Ubuntu"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_sGif1B1NEfG8gflEumU_rg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_sGif1B1NEfG8gflEumU_rg" points="[50, 24, -193, 27]$[243, 24, 0, 27]$[243, 11, 0, 14]"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_gfcEYB1OEfG8gflEumU_rg" type="4001" element="_gfbdUB1OEfG8gflEumU_rg" source="_exoUbx1NEfG8gflEumU_rg" target="_gfZBEB1OEfG8gflEumU_rg" roundedBendpointsRadius="10" routing="Rectilinear">
       <children xmi:type="notation:DecorationNode" xmi:id="_gfcEYx1OEfG8gflEumU_rg" type="6001" element="_gfbdUB1OEfG8gflEumU_rg">
